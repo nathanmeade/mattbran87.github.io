@@ -35,7 +35,7 @@ The `CLAUDE.md` file handles the first point passively. Your prompts handle the 
 Even good prompts rarely produce perfect code on the first try. The real skill is in the iteration:
 
 1. **Start broad** — describe the feature at a high level
-2. **Review the approach** — check the AI's plan before it writes code
+2. **Review the approach** — check the AI's plan before it writes code (this is where "Plan Mode" can come in handy)
 3. **Refine incrementally** — fix issues one at a time rather than re-prompting from scratch
 4. **Capture decisions** — document why you chose one approach over another
 
